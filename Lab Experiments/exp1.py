@@ -1,10 +1,10 @@
 import numpy as np
 
-sales_data=np.array([
+data=np.array([
     [100,150,200],
     [250,300,350],
     [400,450,500]
 ])
 
-average_price=np.mean(sales_data)
-print(average_price)
+avg_price=np.mean(data)
+print(avg_price)
